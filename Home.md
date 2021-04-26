@@ -1,1 +1,38 @@
-Welcome to the googleCloudPlatform wiki!
+# 1. 계정생성
+* https://cloud.google.com/ 접속.
+* [콘솔] 및 [콘솔로이동] 클릭.
+* Google Cloud 가입.(해외결제 가능한 신용카드 필요)
+# 2. 프로젝트생성
+* 상단의 [My First Project] 클릭.
+* 새 팝업의 우측상단, [새 프로젝트] 클릭.
+* 프로젝트 이름 입력 후, [만들기] 클릭.
+# 3. 클라우드 SDK 설치
+* https://cloud.google.com/sdk  접속.
+* [시작하기] 클릭.
+* OS에 맞는 패키지 압축을 해제.
+* /Users/본인ID/google-cloud-sdk 에 위치.
+* 터미널에서 [$ python -V] 입력 후, 버전확인.(google cloud official은 3.x 버전)
+* 터미널에서 [$ echo $SHELL] 입력 후, 사용 SHELL 확인.
+* 터미널에서 [$ vi ~/.bashrc] 입력 후, gcloud 경로 지정
+* * / : 최상위 디렉토리
+* * ~ : 홈 디렉토리
+* * vi 에디터 사용법은 검색 추천
+* 터미널에서 [$ source ~/.bashrc] 입력하면, 변경적용. 
+* 터미널에서 [$ gcloud -version] 입력 후, gcloud 작동여부 확인.
+* 터미널에서 [$ gcloud init] 입력 후, [1] 엔터.
+* 계정 로그인을 위해, [2] 엔터
+* 브라우저에서 구글 계정으로 로그인 (자동으로 구글 로그인 화면이 뜸)
+* 연결할 프로젝트 번호 클릭.
+# 4. 서비스 계정 키설정
+* [메뉴] - [IAM관리자] - [IAM] 클릭.
+* 상단의 [추가] 클릭.
+* [새 구성원] 명을 입력후, [만들기] 클릭.
+* [역할선택] - [기본] - [소유자] - [저장] 클릭.
+* [메뉴] - [서비스계정] - [해당키계정] 클릭.
+* 상단의 [키] 클릭 후, [키추가] 클릭.
+* [JSON] - [만들기] 클릭 후, 원하는 위치에 저장.
+* 터미널에서 [$ vi ~/.bashrc]입력 후, 키 경로 편집
+* * export GOOGLE_APPLICATION_CREDENTIALS = [경로]
+
+
+
