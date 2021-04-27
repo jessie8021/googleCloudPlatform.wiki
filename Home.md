@@ -1,4 +1,4 @@
-# 01. Init
+# [ 01. Init](https://github.com/jessie8021/googleCloudPlatform/wiki/01.Init)
 > 1. 계정생성
 > 2. 프로젝트 생성
 > 3. 클라우드 SDK설치
