@@ -68,7 +68,7 @@
 * 터미널에서 [$ vi ~/.bashrc]입력 후, 키 경로 편집
 * * export GOOGLE_APPLICATION_CREDENTIALS = [경로]
 
-![스크린샷 2021-04-27 오후 1 20 07](https://user-images.githubusercontent.com/6468203/116185076-d9086280-a75b-11eb-94e3-1445a5e348df.png)
+![스크린샷 2021-04-27 오후 1 23 51](https://user-images.githubusercontent.com/6468203/116185120-f0475000-a75b-11eb-9b9a-b6332f1a352d.png)
 
 
 
