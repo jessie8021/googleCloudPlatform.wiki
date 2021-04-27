@@ -37,11 +37,13 @@
 * 터미널에서 [$ gcloud init] 입력 후, [1] 엔터.
 
 ![스크린샷 2021-04-26 오후 3 29 45](https://user-images.githubusercontent.com/6468203/116182803-d3108280-a757-11eb-9c97-9e765612d975.png)
-* 계정 로그인을 위해, [2] 엔터
+* 원하는 계정 번호 엔터
 
+![스크린샷 2021-04-27 오후 1 05 55](https://user-images.githubusercontent.com/6468203/116184424-b295f780-a75a-11eb-9533-ce0eaf24087e.png)
 
 * 브라우저에서 구글 계정으로 로그인 (자동으로 구글 로그인 화면이 뜸)
 
+![스크린샷 2021-04-27 오후 1 05 30](https://user-images.githubusercontent.com/6468203/116184429-b45fbb00-a75a-11eb-8f59-d50db88e21cf.png)
 
 * 연결할 프로젝트 번호 클릭.
 
