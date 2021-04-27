@@ -8,24 +8,39 @@
 * 상단의 [My First Project] 클릭.
 * 새 팝업의 우측상단, [새 프로젝트] 클릭.
 * 프로젝트 이름 입력 후, [만들기] 클릭.
+
 ![스크린샷 2021-04-26 오후 3 23 35](https://user-images.githubusercontent.com/6468203/116182435-3b129900-a757-11eb-8e58-d65084c06a41.png)
+
 # 3. 클라우드 SDK 설치
 * https://cloud.google.com/sdk  접속.
 * [시작하기] 클릭.
 * OS에 맞는 패키지 압축을 해제.
 * /Users/본인ID/google-cloud-sdk 에 위치.
+
+![스크린샷 2021-04-26 오후 3 25 05](https://user-images.githubusercontent.com/6468203/116182786-cee46500-a757-11eb-9f7e-24cc1a628f36.png)
 * 터미널에서 [$ python -V] 입력 후, 버전확인.(google cloud official은 3.x 버전)
+
+![스크린샷 2021-04-26 오후 3 25 58](https://user-images.githubusercontent.com/6468203/116182792-d0ae2880-a757-11eb-9169-80d793feb77f.png)
 * 터미널에서 [$ echo $SHELL] 입력 후, 사용 SHELL 확인.
+
+![스크린샷 2021-04-26 오후 3 26 34](https://user-images.githubusercontent.com/6468203/116182795-d146bf00-a757-11eb-987a-a277da6f1760.png)
 * 터미널에서 [$ vi ~/.bashrc] 입력 후, gcloud 경로 지정
 * * / : 최상위 디렉토리
 * * ~ : 홈 디렉토리
 * * vi 에디터 사용법은 검색 추천
+
+![스크린샷 2021-04-26 오후 3 27 23](https://user-images.githubusercontent.com/6468203/116182797-d1df5580-a757-11eb-84ed-1a2cdc0f2e2f.png)
 * 터미널에서 [$ source ~/.bashrc] 입력하면, 변경적용. 
 * 터미널에서 [$ gcloud -version] 입력 후, gcloud 작동여부 확인.
+
+![스크린샷 2021-04-26 오후 3 28 41](https://user-images.githubusercontent.com/6468203/116182800-d277ec00-a757-11eb-9687-76b8bec0c100.png)
 * 터미널에서 [$ gcloud init] 입력 후, [1] 엔터.
+
+![스크린샷 2021-04-26 오후 3 29 45](https://user-images.githubusercontent.com/6468203/116182803-d3108280-a757-11eb-9c97-9e765612d975.png)
 * 계정 로그인을 위해, [2] 엔터
 * 브라우저에서 구글 계정으로 로그인 (자동으로 구글 로그인 화면이 뜸)
 * 연결할 프로젝트 번호 클릭.
+
 # 4. 서비스 계정 키설정
 * [메뉴] - [IAM관리자] - [IAM] 클릭.
 * 상단의 [추가] 클릭.
