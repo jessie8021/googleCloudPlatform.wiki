@@ -1,5 +1,6 @@
 # 1. 계정생성
 * https://cloud.google.com/ 접속.
+![](![스크린샷 2021-04-26 오후 3 22 09](https://user-images.githubusercontent.com/6468203/116182213-d5bea800-a756-11eb-893e-7898c8210973.png))
 * [콘솔] 및 [콘솔로이동] 클릭.
 * Google Cloud 가입.(해외결제 가능한 신용카드 필요)
 # 2. 프로젝트생성
