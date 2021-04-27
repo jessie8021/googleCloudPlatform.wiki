@@ -38,8 +38,14 @@
 
 ![스크린샷 2021-04-26 오후 3 29 45](https://user-images.githubusercontent.com/6468203/116182803-d3108280-a757-11eb-9c97-9e765612d975.png)
 * 계정 로그인을 위해, [2] 엔터
+
+![스크린샷 2021-04-27 오후 1 05 30](https://user-images.githubusercontent.com/6468203/116184010-e886ac00-a759-11eb-85d5-4d5abf08e5ab.png)
 * 브라우저에서 구글 계정으로 로그인 (자동으로 구글 로그인 화면이 뜸)
+
+![스크린샷 2021-04-27 오후 1 05 55](https://user-images.githubusercontent.com/6468203/116184013-e9b7d900-a759-11eb-8a7a-eed659a20412.png)
 * 연결할 프로젝트 번호 클릭.
+
+![스크린샷 2021-04-27 오후 1 06 33](https://user-images.githubusercontent.com/6468203/116184020-ed4b6000-a759-11eb-876f-06cb657176b4.png)
 
 # 4. 서비스 계정 키설정
 * [메뉴] - [IAM관리자] - [IAM] 클릭.
