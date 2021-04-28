@@ -9,3 +9,11 @@
 > 3. 커스텀 역할 만들기
 > 4. 커스텀 역할 중지
 > 5. gcloud 명령어로 권한 수정
+# [03. Compute Engine](https://github.com/jessie8021/googleCloudPlatform/wiki/03.-Compute-Engine)
+> 1. Compute Engine 인스턴스 생성
+> 2. SSH로 VM에 접속하기
+> 3. 선점형 인스턴스 만들기
+> 4. 인스턴스 스냅샷 만들기
+> 5. 스냅샷으로 인스턴스 만들기
+> 6. Marketplace 에서 인스턴스 만들기
+> 7. 맞춤 이미지 만들기
