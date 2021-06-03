@@ -1,1 +1,25 @@
-Welcome to the googleCloudPlatform wiki!
+# [ 01. Init](https://github.com/jessie8021/googleCloudPlatform/wiki/01.Init)
+> 1. 계정생성
+> 2. 프로젝트 생성
+> 3. 클라우드 SDK설치
+> 4. 서비스 계정 키 설정
+# [02. Cloud IAM](https://github.com/jessie8021/googleCloudPlatform/wiki/02.-Cloud-IAM)
+> 1. 다른 계정에 권한주기
+> 2. 권한 수정 및 삭제
+> 3. 커스텀 역할 만들기
+> 4. 커스텀 역할 중지
+> 5. gcloud 명령어로 권한 수정
+# [03. Compute Engine](https://github.com/jessie8021/googleCloudPlatform/wiki/03.-Compute-Engine)
+> 1. Compute Engine 인스턴스 생성
+> 2. SSH로 VM에 접속하기
+> 3. 선점형 인스턴스 만들기
+> 4. 인스턴스 스냅샷 만들기
+> 5. 스냅샷으로 인스턴스 만들기
+> 6. Marketplace 에서 인스턴스 만들기
+> 7. 맞춤 이미지 만들기
+> 8. 인스턴스 템플릿 만들기
+> 9. 인스턴스 그룹 만들기
+# [04. VPC (Virtual Private Cloud)](https://github.com/jessie8021/googleCloudPlatform/wiki/04.-VPC(Virtual-Private-Cloud))
+> 1. VPC 네트워크 설정
+> 2. 방화벽 규칙 만들기
+> 3. 외부 고정 IP 만들기
