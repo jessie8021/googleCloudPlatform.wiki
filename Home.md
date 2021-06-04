@@ -24,4 +24,10 @@
 > 2. 방화벽 규칙 만들기
 > 3. 외부 고정 IP 만들기
 # [05. Cloud Load Balancing & Auto Scaling](https://github.com/jessie8021/googleCloudPlatform/wiki/05.-Cloud-Load-Balancing-&-Auto-Scaling)
-> 1. VM 인스턴스에 오토 스케일링과 로드 밸런스 달기
+> 1. VM인스턴스 생성
+> 2. 스냅샷 생성
+> 3. 디스크 생성
+> 4. 이미지 생성
+> 5. 인스턴스 템플릿
+> 6. 인스턴스 그룹
+> 7. 로드 밸런서
