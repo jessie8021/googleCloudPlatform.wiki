@@ -31,4 +31,9 @@
  5. 인스턴스 템플릿 생성
  6. 인스턴스 그룹 생성
  7. 로드 밸런서 생성
+# [06. GCS(Google Cloud Storage)](https://github.com/jessie8021/googleCloudPlatform/wiki/06.-GCS(Google-Cloud-Storage))
+ 1. 버킷 만들기
+ 2. 객체 업로드 및 다운로드
+ 3. 버킷 및 파일 권한 수정
+ 4. gsutil명령어
 
