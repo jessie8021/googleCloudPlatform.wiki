@@ -36,4 +36,9 @@
  2. 객체 업로드 및 다운로드
  3. 버킷 및 파일 권한 수정
  4. gsutil명령어
-
+# [07. Cloud SQL](https://github.com/jessie8021/googleCloudPlatform/wiki/07.-Cloud-SQL)
+* 1. Cloud SQL 인스턴스 만들기
+* 2. 인스턴스 수정
+* 3. 공개 IP 구성 및 클라이언트 연결
+* 4. Cloud SQL 프록시로 MYSQL 클라이언트 연결 
+* 5. 내보내기 & 가져오기
