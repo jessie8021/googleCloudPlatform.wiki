@@ -42,3 +42,7 @@
 * 3. 공개 IP 구성 및 클라이언트 연결
 * 4. Cloud SQL 프록시로 MYSQL 클라이언트 연결 
 * 5. 내보내기 & 가져오기
+# [08. Big Query](https://github.com/jessie8021/googleCloudPlatform/wiki/08.-Big-Query)
+* 1. 데이터 세트 및 테이블 생성 및 삭제
+* 2. CSV로 테이블 만들기
+* 3. 간단한 SQL 및 시각화와 저장
