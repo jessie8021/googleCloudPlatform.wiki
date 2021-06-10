@@ -37,12 +37,15 @@
  3. 버킷 및 파일 권한 수정
  4. gsutil명령어
 # [07. Cloud SQL](https://github.com/jessie8021/googleCloudPlatform/wiki/07.-Cloud-SQL)
-* 1. Cloud SQL 인스턴스 만들기
-* 2. 인스턴스 수정
-* 3. 공개 IP 구성 및 클라이언트 연결
-* 4. Cloud SQL 프록시로 MYSQL 클라이언트 연결 
-* 5. 내보내기 & 가져오기
+ 1. Cloud SQL 인스턴스 만들기
+ 2. 인스턴스 수정
+ 3. 공개 IP 구성 및 클라이언트 연결
+ 4. Cloud SQL 프록시로 MYSQL 클라이언트 연결 
+ 5. 내보내기 & 가져오기
 # [08. Big Query](https://github.com/jessie8021/googleCloudPlatform/wiki/08.-Big-Query)
-* 1. 데이터 세트 및 테이블 생성 및 삭제
-* 2. CSV로 테이블 만들기
-* 3. 간단한 SQL 및 시각화와 저장
+ 1. 데이터 세트 및 테이블 생성 및 삭제
+ 2. CSV로 테이블 만들기
+ 3. 간단한 SQL 및 시각화와 저장
+# [09. Cloud Composer](https://github.com/jessie8021/googleCloudPlatform/wiki/09.-Cloud-Composer)
+ 1. Cloud Composer 에 워크 플로 만들어서 올리기
+ 2. Python 패키지 설치하기
