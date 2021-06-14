@@ -49,6 +49,6 @@
 # [09. Cloud Composer](https://github.com/jessie8021/googleCloudPlatform/wiki/09.-Cloud-Composer)
  1. Cloud Composer 에 워크 플로 만들어서 올리기
  2. Python 패키지 설치하기
-# [10. Source Repositories](https://github.com/jessie8021/googleCloudPlatform/wiki/12.-Source-Repositories)
+# [10. Source Repositories](https://github.com/jessie8021/googleCloudPlatform/wiki/10.-Source-Repositories)
  1. Repository 만들어서 Push 하기
  2. 외부 Repository와 연동하기
