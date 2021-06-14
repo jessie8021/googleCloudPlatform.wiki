@@ -52,3 +52,6 @@
 # [10. Source Repositories](https://github.com/jessie8021/googleCloudPlatform/wiki/10.-Source-Repositories)
  1. Repository 만들어서 Push 하기
  2. 외부 Repository와 연동하기
+# [11. Cloud Pub/Sub](https://github.com/jessie8021/googleCloudPlatform/wiki/11.-Cloud-Pub-Sub)
+ 1. Topic(주제) 및 Subscription(구독) 생성 및 메시지 게시
+ 2. Python으로 간단한 Publish(게시) 및 Subscribe(구독) 하기
