@@ -55,3 +55,6 @@
 # [11. Cloud Pub/Sub](https://github.com/jessie8021/googleCloudPlatform/wiki/11.-Cloud-Pub-Sub)
  1. Topic(주제) 및 Subscription(구독) 생성 및 메시지 게시
  2. Python으로 간단한 Publish(게시) 및 Subscribe(구독) 하기
+# [12. Cloud Dataproc](https://github.com/jessie8021/googleCloudPlatform/wiki/12.-Cloud-Dataproc)
+ 1. Dataproc 클러스터 만들기
+ 2. PySpark 로 WordCount해보기
