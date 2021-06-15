@@ -76,3 +76,6 @@
 # [17. Cloud Speech to Text](https://github.com/jessie8021/googleCloudPlatform/wiki/17.-Cloud-Speech-to-Text)
  1. Speech to Text활성화 하기
  2. 음성파일 (mp3)을 이용하여 텍스트 받아적기
+# [18. Cloud Text to Speech](https://github.com/jessie8021/googleCloudPlatform/wiki/18.-Cloud-Text-to-Speech)
+ 1. Cloud Text-to-Speech API설정
+ 2. text로 음성 파일 생성
