@@ -66,7 +66,7 @@
  2. 커스텀 측정 항목 만들어서 알람 설정
 # [15. Cloud Translation](https://github.com/jessie8021/googleCloudPlatform/wiki/15.-Cloud-Translation)
  1. Translation API사용하기
-# [16. Cloud Natural Language](16. Cloud Natural Language)
+# [16. Cloud Natural Language](https://github.com/jessie8021/googleCloudPlatform/wiki/16.-Cloud-Natural-Language)
  1. Cloud Natural Language설정
  2. 항목 분석
  3. 감정 분석
