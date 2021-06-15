@@ -73,3 +73,6 @@
  4. 항목 감정 분석
  5. 구문 분석
  6. 카테고리 분석
+# [17. Cloud Speech to Text](https://github.com/jessie8021/googleCloudPlatform/wiki/17.-Cloud-Speech-to-Text)
+ 1. Speech to Text활성화 하기
+ 2. 음성파일 (mp3)을 이용하여 텍스트 받아적기
