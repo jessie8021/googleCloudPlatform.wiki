@@ -64,5 +64,5 @@
 # [14. Stackdriver](https://github.com/jessie8021/googleCloudPlatform/wiki/14.-Stackdriver)
  1. Stackdriver Agent설치
  2. 커스텀 측정 항목 만들어서 알람 설정
-# [17. Cloud Translation](https://github.com/jessie8021/googleCloudPlatform/wiki/17.-Cloud-Translation)
+# [15. Cloud Translation](https://github.com/jessie8021/googleCloudPlatform/wiki/15.-Cloud-Translation)
  1. Translation API사용하기
