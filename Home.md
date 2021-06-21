@@ -79,3 +79,14 @@
 # [18. Cloud Text to Speech](https://github.com/jessie8021/googleCloudPlatform/wiki/18.-Cloud-Text-to-Speech)
  1. Cloud Text-to-Speech API설정
  2. text로 음성 파일 생성
+#[19. Cloud Vision](https://github.com/jessie8021/googleCloudPlatform/wiki/19.-Cloud-Vision)
+ 1. Cloud Vision API 설정
+ 2. Document Detection
+ 3. Face Detection
+ 4. Label Detection
+ 5. Landmark Detection
+ 6. Localize Object Detection
+ 7.Logo Detection
+ 8. OCR Detection
+ 9. Properties Detection
+ 10. Web Detection 
