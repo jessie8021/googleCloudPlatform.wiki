@@ -92,3 +92,6 @@
  10. Web Detection 
 # [20. Cloud AutoML](https://github.com/jessie8021/googleCloudPlatform/wiki/20.-Cloud-AutoML)
  1. AutoML Vision으로 간단한 모델 만들기
+# [21. Cloud Funtions](https://github.com/jessie8021/googleCloudPlatform/wiki/21.-Cloud-Functions)
+ 1. Cloud Functions 살펴보기
+ 2. Cloud Functions 로 이미지 업로드 하여 글자만 추출해서 BigQuery에 넣기.
