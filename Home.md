@@ -95,3 +95,4 @@
 # [21. Cloud Funtions](https://github.com/jessie8021/googleCloudPlatform/wiki/21.-Cloud-Functions)
  1. Cloud Functions 살펴보기
  2. Cloud Functions 로 이미지 업로드 하여 글자만 추출해서 BigQuery에 넣기.
+# [22. GCP로 실시간 처리 시스템 만들기](https://github.com/jessie8021/googleCloudPlatform/wiki/22.--GCP%EB%A1%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B2%98%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0)
